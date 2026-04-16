@@ -1,0 +1,253 @@
+:root {
+  --paper: #fffdf7;
+  --ink: #1f2933;
+  --muted: #52606d;
+  --gold: #f2c14e;
+  --deep-gold: #d69a00;
+  --sage: #dff3e3;
+  --teal: #2a6f6b;
+  --card: rgba(255, 255, 255, 0.88);
+  --shadow: 0 18px 45px rgba(31, 41, 51, 0.12);
+  --radius: 22px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(242, 193, 78, 0.28), transparent 34%),
+    linear-gradient(180deg, #fff9eb 0%, #f7fbf8 48%, #fefefe 100%);
+}
+
+a {
+  color: inherit;
+}
+
+.hero {
+  padding: 1.25rem 1.25rem 2.5rem;
+}
+
+.topbar,
+.page-nav {
+  max-width: 1120px;
+  margin: 0 auto 1.5rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.brand,
+.page-nav .brand {
+  text-decoration: none;
+  font-family: "Fraunces", serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.nav-links,
+.page-links {
+  display: flex;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.nav-links a,
+.page-links a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.hero-panel,
+.lesson-header {
+  max-width: 1120px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(223, 243, 227, 0.88));
+  border: 1px solid rgba(42, 111, 107, 0.08);
+  border-radius: 30px;
+  box-shadow: var(--shadow);
+  padding: 3rem;
+}
+
+.eyebrow,
+.lesson-label,
+.lesson-tag {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--teal);
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Fraunces", serif;
+  line-height: 1.1;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 5vw, 4.4rem);
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  margin-bottom: 0.9rem;
+}
+
+h3 {
+  font-size: 1.45rem;
+  margin-bottom: 0.8rem;
+}
+
+p,
+li {
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.hero-copy,
+.lesson-summary {
+  max-width: 760px;
+  font-size: 1.05rem;
+}
+
+.hero-actions,
+.lesson-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.75rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.9rem 1.3rem;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.button.primary {
+  background: var(--ink);
+  color: white;
+}
+
+.button.secondary {
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(31, 41, 51, 0.12);
+}
+
+.page-shell,
+.lesson-shell {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1.25rem 3rem;
+}
+
+.intro-grid,
+.lesson-grid,
+.content-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.intro-grid,
+.lesson-grid {
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  margin-top: 1.5rem;
+}
+
+.content-grid {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  margin-top: 1.5rem;
+}
+
+.card,
+.lesson-card,
+.content-card {
+  background: var(--card);
+  border: 1px solid rgba(31, 41, 51, 0.08);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+}
+
+.accent-card {
+  background: linear-gradient(160deg, rgba(242, 193, 78, 0.2), rgba(255, 255, 255, 0.92));
+}
+
+.feature-list,
+.practice-list,
+.answer-list {
+  padding-left: 1.15rem;
+  margin: 0;
+}
+
+.lesson-card {
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.lesson-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 46px rgba(31, 41, 51, 0.16);
+}
+
+.text-link {
+  color: var(--teal);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.example-box,
+.answer-box {
+  background: rgba(223, 243, 227, 0.56);
+  border-left: 5px solid var(--teal);
+  border-radius: 18px;
+  padding: 1rem 1.1rem;
+}
+
+.answer-box {
+  background: rgba(242, 193, 78, 0.18);
+  border-left-color: var(--deep-gold);
+}
+
+.callout {
+  display: inline-block;
+  background: rgba(42, 111, 107, 0.1);
+  color: var(--teal);
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  margin-bottom: 0.8rem;
+}
+
+@media (max-width: 720px) {
+  .hero-panel,
+  .lesson-header,
+  .card,
+  .lesson-card,
+  .content-card {
+    padding: 1.25rem;
+  }
+
+  h1 {
+    font-size: 2.35rem;
+  }
+}
